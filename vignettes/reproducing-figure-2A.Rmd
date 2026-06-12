@@ -1,0 +1,9 @@
+---
+title: "Reproducing Figure 2A"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Reproducing Figure 2A}
+---
+```{r}
+library(fig2arepro)
+```

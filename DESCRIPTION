@@ -1,0 +1,33 @@
+Package: fig2arepro
+Type: Package
+Title: Reproduce Figure 2A from Orlando et al.
+Version: 1.0.0
+Authors@R:
+    person(given = "Your",
+           family = "Name",
+           role = c("aut","cre"),
+           email = "you@example.org")
+Description: Research-grade workflow for reproducing Figure 2A from the
+ supplementary RNA-seq dataset.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    dplyr,
+    tidyr,
+    ggplot2,
+    readxl,
+    tibble,
+    scales,
+    rlang
+Suggests:
+    testthat,
+    knitr,
+    rmarkdown,
+    pkgdown,
+    covr,
+    roxygen2
+Config/testthat/edition: 3
+VignetteBuilder: knitr
